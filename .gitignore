@@ -3,3 +3,15 @@ __pycache__/
 venv/
 .env
 .DS_Store
+.idea/
+__pycache__/
+*.pyc
+.venv/
+
+frontend/node_modules/
+frontend/build/
+
+backend/dataset/
+backend/spectrograms/
+backend/features.csv
+backend/dataset.csv
