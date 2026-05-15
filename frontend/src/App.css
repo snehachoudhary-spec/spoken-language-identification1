@@ -1,0 +1,77 @@
+body {
+  font-family: Segoe UI;
+  background: #0f172a;
+  color: white;
+  margin: 0;
+  padding: 20px;
+}
+
+.main {
+  display: flex;
+  gap: 20px;
+}
+
+.left,
+.right {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.left {
+  width: 30%;
+}
+
+.right {
+  width: 70%;
+}
+
+input,
+select,
+button {
+  width: 95%;
+  margin: 6px;
+  padding: 10px;
+}
+
+.start {
+  background: green;
+}
+
+.stop {
+  background: red;
+}
+
+.rec {
+  color: red;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid white;
+  padding: 8px;
+}
+
+.prompt {
+  background: #1e293b;
+  padding: 15px;
+  margin-top: 10px;
+}
+
+.info-box {
+  background: #334155;
+  padding: 15px;
+  margin: 10px 0;
+}
